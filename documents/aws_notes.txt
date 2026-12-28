@@ -1,0 +1,19 @@
+AWS Glue
+
+AWS Glue is a serverless data integration service provided by Amazon Web Services. It is used to discover, prepare, transform, and integrate data from different sources. AWS Glue supports ETL (Extract, Transform, Load) pipelines.
+
+Amazon S3
+
+Amazon Simple Storage Service (S3) is an object storage service. It is commonly used to store raw data, processed data, files, images, and backups. In data engineering, S3 is frequently used as a data lake.
+
+Amazon Redshift
+
+Amazon Redshift is a cloud-based data warehouse service. It is designed for analytical queries and large-scale data analysis. Data engineers use Redshift to store structured data and support business intelligence reporting.
+
+AWS Lambda
+
+AWS Lambda is a serverless compute service. It runs code in response to events without requiring users to manage servers. It can be used to trigger data processing workflows.
+
+Amazon Athena
+
+Amazon Athena is an interactive query service that allows users to analyze data stored in Amazon S3 using SQL. It does not require managing database infrastructure.
